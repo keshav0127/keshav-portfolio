@@ -585,6 +585,37 @@ textarea {
   color: var(--text-primary);
 }
 
+.sgpa-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(76px, 1fr));
+  gap: 8px;
+  margin: 14px 0 0;
+}
+
+.sgpa-item {
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background-color: var(--bg-alt);
+  text-align: center;
+}
+
+.sgpa-item dt {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.sgpa-item dd {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
 .focus-note {
   padding-top: 18px;
   border-top: 1px solid var(--border);

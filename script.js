@@ -326,12 +326,12 @@
     if (!certsGrid) return;
     certsGrid.replaceChildren();
 
-    // Verified academic credential from resume
+    // Verified academic credential with semester-wise average
     const academicCard = buildCertificateCard({
-      title: "B.Tech in Artificial Intelligence & Machine Learning (CGPA: 9.16)",
+      title: "B.Tech in Artificial Intelligence & Machine Learning (CGPA: 9.26)",
       issuer: "SIES Graduate School Of Technology, Navi Mumbai",
-      metaText: "SIES Graduate School Of Technology · Academic Standing",
-      date: "Verified Resume Record",
+      metaText: "SIES Graduate School Of Technology · Sem 1–5 SGPA: 8.89, 9.48, 8.86, 9.67, 9.41",
+      date: "Academic Standing",
       subtleBadge: true,
     });
     certsGrid.appendChild(academicCard);
