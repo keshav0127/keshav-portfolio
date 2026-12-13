@@ -1,0 +1,27 @@
+HOW TO ADD CERTIFICATES FROM FILE EXPLORER
+==========================================
+
+Only you can add certificates by editing files inside your portfolio folder.
+Visitors cannot add or modify certificates from the browser.
+
+Steps:
+1. Put your certificate file (.pdf, .png, .jpg, or .webp) into this "certificates" folder.
+   Example: certificates\python-certificate.pdf
+
+2. Open "certificates.js" in this folder using Notepad or VS Code.
+
+3. Add your certificate inside window.PORTFOLIO_CERTIFICATES = [ ... ]; like this:
+
+   window.PORTFOLIO_CERTIFICATES = [
+     {
+       title: "Your Certificate Name",
+       issuer: "Issuing Organization (e.g., Coursera, NPTEL, AWS)",
+       date: "Month Year (e.g., Dec 2026)",
+       file: "certificates/python-certificate.pdf"
+     }
+   ];
+
+   (You can also use an external credential URL in "file" or "url", e.g., "https://...")
+
+4. Save "certificates.js" and refresh your portfolio page.
+   Your certificate card and "View Certificate" button will appear automatically.
