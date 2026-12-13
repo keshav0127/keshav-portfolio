@@ -730,17 +730,20 @@ textarea {
 }
 
 .project-cover {
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 7;
   width: 100%;
   overflow: hidden;
-  background-color: var(--bg-subtle);
+  background-color: var(--bg-alt);
   border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .project-cover img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   transition: transform 0.35s ease;
 }
 
